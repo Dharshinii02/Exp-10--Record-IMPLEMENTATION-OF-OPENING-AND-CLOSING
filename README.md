@@ -40,7 +40,7 @@ image = np.zeros((500, 500, 3), dtype=np.uint8)
 
 # Add text to the image using cv2.putText()
 font = cv2.FONT_HERSHEY_SIMPLEX
-cv2.putText(image, 'L', (100, 250),
+cv2.putText(image, 'Dharshini J', (100, 250),
             font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 
 # Create a structuring element (3x3 kernel)
